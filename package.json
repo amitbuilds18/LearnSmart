@@ -1,0 +1,11 @@
+{
+  "name": "learnsmart",
+  "version": "1.0.0",
+  "description": "LearnSmart is a responsive **MERN stack** online learning platform where students can browse courses, view details, and enroll for free in one click, while administrators manage the course catalog from a dedicated dashboard.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
